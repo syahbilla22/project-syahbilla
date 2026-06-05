@@ -1,0 +1,176 @@
+/* 1. Variabel Warna Modern */
+:root {
+    --bg-main: #fcfcfc;          /* Putih tulang lembut */
+    --soft-pink: #fce4ec;        /* Pink lembut */
+    --accent-pink: #ec407a;      /* Pink tegas untuk tombol */
+    --soft-blue: #e3f2fd;        /* Biru lembut */
+    --dark-grey: #37474f;        /* Teks utama */
+    --pink-btn: #ec407a;         /* Definisi variabel pink untuk tombol */
+}
+
+/* 2. Styling Dasar */
+body {
+    font-family: 'Poppins', sans-serif !important;
+    color: var(--dark-grey) !important;
+    background-color: var(--bg-main) !important;
+    overflow-x: hidden; /* Mencegah munculnya scroll horizontal */
+}
+
+/* 3. Navbar */
+.navbar {
+    background-color: var(--soft-blue) !important;
+    border-bottom: 2px solid rgba(255,255,255,0.5) !important;
+}
+
+.navbar-brand {
+    color: var(--accent-pink) !important;
+    font-weight: 800 !important;
+}
+
+/* 4. Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--soft-pink), #ffffff) !important;
+    padding: 60px 20px !important;
+    border-radius: 40px !important;
+    margin: 30px 0 !important;
+    box-shadow: 0 10px 30px rgba(236, 64, 122, 0.1) !important;
+}
+
+/* 5. Card Produk */
+.card {
+    background-color: #ffffff !important;
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 20px !important;
+    padding: 15px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-pink) !important;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* 6. Tombol */
+.btn-primary {
+    background-color: var(--accent-pink) !important;
+    border-radius: 50px !important;
+    padding: 10px 30px !important;
+    border: none;
+}
+
+.btn-outline-pink {
+    border: 2px solid var(--pink-btn) !important;
+    color: var(--pink-btn) !important;
+    border-radius: 50px !important;
+}
+
+.btn-outline-pink:hover {
+    background-color: var(--pink-btn) !important;
+    color: white !important;
+}
+
+/* 7. Footer */
+.footer {
+    background-color: #f8f9fa !important;
+    border-top: 5px solid var(--soft-pink) !important;
+    padding: 60px 0 !important;
+}
+
+.product-img-uniform {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* --- RESPONSIVE UNTUK HP (Layar < 768px) --- */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 30px 15px !important;
+        border-radius: 25px !important;
+    }
+
+    h1 { font-size: 1.6rem !important; }
+
+    /* Mengatur grid produk agar 2 kolom di HP */
+    .col-md-2 {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        padding: 5px !important;
+    }
+    
+    .navbar-brand { font-size: 1.2rem !important; }
+}
+/* Perbaikan agar di HP tidak sumpek */
+@media (max-width: 768px) {
+    /* Mengurangi padding section agar konten lebih lega */
+    .my-5 { margin-top: 2rem !important; margin-bottom: 2rem !important; }
+    
+    /* Mengatur card produk agar tampil 2 kolom di HP */
+    .row .col-md-2 {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+        padding: 5px !important;
+    }
+    
+    /* Mengecilkan font judul agar tidak patah/terpotong */
+    h1 { font-size: 1.4rem !important; }
+    
+    /* Memastikan gambar hero section pas */
+    .rounded-4 img { height: 200px !important; }
+}
+
+/* Memastikan elemen tidak melebar ke samping (scroll horisontal) */
+body { overflow-x: hidden; }
+
+/* 8. Tipografi Modern & Dinamis */
+
+/* Memberikan spasi antar baris agar teks tidak terlihat menumpuk */
+p {
+    line-height: 1.7 !important;
+    color: #546e7a !important; /* Warna abu-abu lebih soft agar mata tidak lelah */
+    margin-bottom: 1.5rem !important;
+}
+
+/* Membuat judul lebih elegan */
+h1, h2, h3, h4 {
+    color: var(--dark-grey) !important;
+    letter-spacing: -0.5px !important; /* Judul lebih rapat/modern */
+    font-weight: 700 !important;
+    margin-bottom: 1.2rem !important;
+}
+
+/* Memberikan efek 'Badge' atau highlight pada teks penting */
+.text-highlight {
+    color: var(--accent-pink) !important;
+    font-weight: 600 !important;
+}
+
+/* Mempercantik tampilan list (seperti di footer) */
+ul {
+    list-style-type: none !important;
+    padding-left: 0 !important;
+}
+
+ul li {
+    margin-bottom: 8px !important;
+    transition: 0.3s !important;
+}
+
+ul li a {
+    text-decoration: none !important;
+    color: #78909c !important;
+}
+
+ul li a:hover {
+    color: var(--accent-pink) !important;
+    padding-left: 5px !important; /* Efek halus saat mouse diarahkan */
+}
+
+/* Responsive Font untuk HP */
+@media (max-width: 768px) {
+    h1 { font-size: 1.8rem !important; line-height: 1.2 !important; }
+    h3 { font-size: 1.3rem !important; }
+    p { font-size: 0.95rem !important; }
+}

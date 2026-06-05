@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKYNIA - AI-Personalized Skincare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SKYNIA</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+                <li class="nav-item"><a class="nav-link" href="analisis.html">Analisis Kulit AI</a></li>
+                <li class="nav-item"><a class="nav-link" href="konsultasi.html">Konsultasi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Artikel</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Promo</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center">
+                <input class="form-control me-3" type="search" placeholder="Cari..." style="width: 150px;">
+                <a href="keranjang.html" class="nav-link me-3">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" width="24" alt="Keranjang">
+                </a>
+                <a href="profil.html" class="nav-link">
+                    <img src="assets/pit.jpeg" width="40" height="40" alt="Profil" style="border-radius: 50%; object-fit: cover; border: 2px solid #ddd;">
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<style>
+    body { padding-top: 70px; }
+</style>
+
+<!-- HERO SECTION DENGAN GAMBAR BERGERAK AUTOMATIS -->
+<section class="container my-5">
+    <div class="row bg-light p-5 rounded-4 align-items-center">
+        <!-- Bagian Kiri: Teks dan Tombol -->
+        <div class="col-md-6">
+            <span class="badge bg-secondary mb-2">AI-Personalized Skincare</span>
+            <h1>Kulit Sehat, Percaya Diri Bersama SKYNIA</h1>
+            <p>Analisis kulit wajah Anda dengan AI dan temukan rekomendasi produk yang tepat untuk hasil terbaik.</p>
+            <a href="analisis.html" class="btn btn-dark">Analisis Kulit Sekarang</a>
+            <a href="produk.html" class="btn btn-outline-dark">Lihat Produk</a>
+        </div>
+        
+        <!-- Bagian Kanan: Gambar Bergerak (Carousel Bootstrap) -->
+        <div class="col-md-6">
+            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+                <!-- Indikator Bulat Kecil di Bawah Gambar (Opsional) -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Konten Gambar-Gambar -->
+                <div class="carousel-inner rounded-4 shadow-sm">
+                    <!-- Gambar 1 (Aktif Pertama Kali) -->
+                    <div class="carousel-item active">
+                        <img src="assets/pic1.webp" 
+                             alt="SKYNIA Skincare 1" 
+                             class="img-fluid" 
+                             style="width: 100%; height: 300px; object-fit: cover;">
+                    </div>
+                    
+                    <!-- Gambar 2 -->
+                    <div class="carousel-item">
+                        <img src="assets/bahan.png" 
+                             alt="SKYNIA Skincare 2" 
+                             class="img-fluid" 
+                             style="width: 100%; height: 300px; object-fit: cover;">
+                    </div>
+                    
+                    <!-- Gambar 3 -->
+                    <div class="carousel-item">
+                        <img src="assets/natural.jpg" 
+                             alt="SKYNIA Skincare 3" 
+                             class="img-fluid" 
+                             style="width: 100%; height: 300px; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Tombol Navigasi Manual Kiri & Kanan (Opsional) -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5 border p-4 rounded-4">
+    <a class="nav-link" href="analisis.html">Analisis Kulit AI</a>
+    <div class="row mt-3">
+        <div class="col-md-4">
+            <img src="assets/OIP.jpg" 
+                 alt="Analisis Wajah AI" 
+                 class="img-fluid rounded-3 shadow-sm" 
+                 style="width: 100%; height: 200px; object-fit: cover; object-position: center;">
+        </div>
+        <div class="col-md-8">
+            <p>Dapatkan insight lengkap tentang kulit Anda hanya dengan foto selfie.</p>
+            <div class="d-flex gap-3">
+                <div class="card p-3">Acne</div>
+                <div class="card p-3">Hidrasi</div>
+                <div class="card p-3">Pori-pori</div>
+                <div class="card p-3">Sensitivitas</div>
+            </div>
+            <a href="analisis.html" class="btn btn-secondary mt-3">Mulai Analisis Kulit</a>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>Rekomendasi Produk untuk Anda</h3>
+        <a href="produk.html">Lihat Semua ></a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic3.jpg" class="card-img-top rounded" alt="Serum Anti-Aging" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Serum</h6>
+                    <p class="fw-bold mb-2">Rp 210.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic4.jpg" class="card-img-top rounded" alt="Moisturizer" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Moisturizer</h6>
+                    <p class="fw-bold mb-2">Rp 159.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic5.jpg" class="card-img-top rounded" alt="Facial Wash" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Facial wash</h6>
+                    <p class="fw-bold mb-2">Rp 120.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic6.jpg" class="card-img-top rounded" alt="Sunscreen" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Sunscreen</h6>
+                    <p class="fw-bold mb-2">Rp 154.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic8.jpg" class="card-img-top rounded" alt="Eyeshadow" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Eyeshadow</h6>
+                    <p class="fw-bold mb-2">Rp 67.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-2">
+            <div class="card border-0 shadow-sm p-2">
+                <img src="assets/pic11.jpg" class="card-img-top rounded" alt="Lip Balm" style="height: 150px; object-fit: cover;">
+                <div class="card-body p-2">
+                    <h6 class="mb-1">Lip blam</h6>
+                    <p class="fw-bold mb-2">Rp 78.000</p>
+                    <button class="btn btn-outline-dark btn-sm w-100">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div> 
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <h5>Tentang SKYNIA</h5>
+                <p class="text-muted">SKYNIA adalah skincare yang dirancang untuk merawat kulit Anda dengan bahan aman, efektif, dan teruji klinis.</p>
+                <div class="social-icons">
+                    <a href="#">IG</a> <a href="#">FB</a> <a href="#">TikTok</a>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <h5>Belanja</h5>
+                <ul>
+                    <li><a href="#">Semua Produk</a></li>
+                    <li><a href="#">Serum</a></li>
+                    <li><a href="#">Cleanser</a></li>
+                    <li><a href="#">Moisturizer</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3">
+                <h5>Informasi</h5>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Cara Belanja</a></li>
+                    <li><a href="#">Pengiriman</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3">
+                <h5>Bantuan</h5>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Hubungi Kami</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="row mt-5 border-top pt-3 text-center">
+            <p class="text-muted">&copy; 2026 SKYNIA. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

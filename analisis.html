@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Kulit AI - SKYNIA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --soft-pink: #fce4ec; --baby-blue: #e3f2fd; --pink-btn: #ec407a; }
+        body { font-family: 'Poppins', sans-serif; background-color: #fafafa; }
+        .navbar { background-color: var(--baby-blue); }
+        .btn-primary { background-color: var(--pink-btn); border: none; }
+        .card { border-radius: 15px; border: none; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SKYNIA</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+                <li class="nav-item"><a class="nav-link" href="analisis.html">Analisis Kulit AI</a></li>
+                <li class="nav-item"><a class="nav-link" href="konsultasi.html">Konsultasi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Artikel</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Promo</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center">
+                <input class="form-control me-3" type="search" placeholder="Cari..." style="width: 150px;">
+                <a href="keranjang.html" class="nav-link me-3">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" width="24" alt="Keranjang">
+                </a>
+                <a href="profil.html" class="nav-link">
+                    <img src="assets/pit.jpeg" width="40" height="40" alt="Profil" style="border-radius: 50%; object-fit: cover; border: 2px solid #ddd;">
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Analisis Kulit dengan AI</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card p-4">
+                    <h5>Upload Foto Selfie Anda</h5>
+                    <p class="text-muted small">AI kami akan memindai kondisi kulit Anda dalam hitungan detik.</p>
+                    <input type="file" class="form-control mb-3">
+                    <button class="btn btn-primary w-100">Mulai Analisis</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card p-4">
+                    <h5>Hasil Analisis</h5>
+                    <hr>
+                    <p>Silakan upload foto terlebih dahulu untuk melihat hasil kondisi kulit Anda (Jerawat, Hidrasi, Pori-pori, dan Sensitivitas).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
